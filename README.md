@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi i am Bikash sah 
+# Hi, I'm Bikash Sah
 
-### Full Stack Developer · Backend Developer . Open to Work
+### Java Backend & Full-Stack Developer · Spring Boot · React · Open to Work
 
 <p>
   <a href="https://www.linkedin.com/in/bikash-sah-java"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -22,9 +22,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a ** Full Stack Developer with a strong backend focus**, based in Delhi, India. I enjoy building practical web applications, designing REST APIs, integrating databases, and creating frontend experiences that work smoothly with the backend.
+I'm a **Java Backend and Full-Stack Developer** specializing in **Spring Boot, React, REST APIs, microservices, Docker, and AI integrations**, based in Delhi, India. I enjoy building practical web applications, designing scalable backend systems, integrating databases, and creating reliable full-stack solutions.
 
-- 🎯 **Target roles:** Java Full Stack Developer · Backend Developer · Junior Software Engineer
+- 🎯 **Target roles:** Java Full-Stack Developer · Backend Developer · Junior Software Engineer
 - 💼 **Availability:** Open to entry-level opportunities and immediate joining
 - 💡 **Interests:** Full-stack development, LLM integrations, workflow automation, and solving real-world problems
 
@@ -37,9 +37,9 @@ I'm a ** Full Stack Developer with a strong backend focus**, based in Delhi, Ind
     <td width="50%" valign="top">
       <h3>💼 Roles I'm Targeting</h3>
       <p>
-        <img src="https://img.shields.io/badge/Java_Full_Stack-Developer-0969DA?style=flat-square" alt="Java Full Stack Developer"/><br/>
-        <img src="https://img.shields.io/badge/Backend-Developer-6F42C1?style=flat-square" alt="Backend Developer"/><br/>
-        <img src="https://img.shields.io/badge/Frontend-Developer-1F883D?style=flat-square" alt="Frontend Developer"/>
+        <img src="https://img.shields.io/badge/Java_Backend-Developer-0969DA?style=flat-square" alt="Java Backend Developer"/><br/>
+        <img src="https://img.shields.io/badge/Java_Full_Stack-Developer-6F42C1?style=flat-square" alt="Java Full Stack Developer"/><br/>
+        <img src="https://img.shields.io/badge/React-Full_Stack-1F883D?style=flat-square" alt="React Full Stack Developer"/>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -48,7 +48,7 @@ I'm a ** Full Stack Developer with a strong backend focus**, based in Delhi, Ind
         <img src="https://img.shields.io/badge/Microservices-0969DA?style=flat-square" alt="Microservices"/>
         <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
         <img src="https://img.shields.io/badge/CI%2FCD-6F42C1?style=flat-square" alt="CI/CD"/><br/>
-        <img src="https://img.shields.io/badge/System Design-1F883D?style=flat-square" alt="System Design"/>
+        <img src="https://img.shields.io/badge/System_Design-1F883D?style=flat-square" alt="System Design"/>
         <img src="https://img.shields.io/badge/LLM-8250DF?style=flat-square" alt="LLM"/>
         <img src="https://img.shields.io/badge/Automation-BC4C00?style=flat-square" alt="Automation"/>
       </p>
@@ -77,7 +77,6 @@ I'm a ** Full Stack Developer with a strong backend focus**, based in Delhi, Ind
 
 <img height="34" src="https://skillicons.dev/icons?i=spring&perline=1" alt="Spring"/>
 
-
 <sub>Spring Boot · Spring MVC · Spring Security · JDBC · JPA / Hibernate</sub>
 
 </td>
@@ -89,7 +88,7 @@ I'm a ** Full Stack Developer with a strong backend focus**, based in Delhi, Ind
 
 <img height="34" src="https://skillicons.dev/icons?i=html,css,react&perline=3" alt="HTML, CSS, React"/>
 
-<sub>HTML · CSS · JavaScript · React </sub>
+<sub>HTML · CSS · JavaScript · React</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -123,6 +122,7 @@ I'm a ** Full Stack Developer with a strong backend focus**, based in Delhi, Ind
 </td>
 </tr>
 </table>
+
 ---
 
 ## 📊 GitHub Analytics
