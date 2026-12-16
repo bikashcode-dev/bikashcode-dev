@@ -43,7 +43,7 @@ I'm a **Java Backend and Full-Stack Developer** specializing in **Spring Boot, R
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>📚 Currently Learning</h3>
+      <h3>📚 Currently using these new tech.. to build project </h3>
       <p>
         <img src="https://img.shields.io/badge/Microservices-0969DA?style=flat-square" alt="Microservices"/>
         <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
