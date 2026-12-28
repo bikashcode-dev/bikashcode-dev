@@ -1,154 +1,30 @@
-<div align="center">
+Bikash Sah (https://www.google.com/search?kgmid=%2Fg%2F11nmt5_0q_&q=but+this+is+not+good+read+me+why+-+you+use+local+and+gneric+word+%2C+you+your+best+to+best+way+to+inhance+this+my+profile+and+reserch+it+on+internet+what+requier+looks+and+need+chaek+github+bikash+sah)
 
-# Hi, I'm Bikash Sah
+Backend & Full-Stack Software Engineer · Java · Spring Boot · Apache Kafka · React · Docker
+New Delhi, India · Portfolio · LinkedIn · bikashsah.dev@gmail.com
+I design event-driven backend services, RESTful APIs, and AI-integrated data tools. My recent work focuses on streaming IoT telemetry with Kafka, translating natural language into SQL queries, and containerizing full-stack Java/React applications.
 
-### Java Backend & Full-Stack Developer · Spring Boot · React · Open to Work
+Selected Engineering Work
 
-<p>
-  <a href="https://www.linkedin.com/in/bikash-sah-java"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:bikashsah.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/bikashcode-dev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <img src="https://img.shields.io/badge/Status-Open_to_Work-2DA44E?style=for-the-badge" alt="Open to work"/>
-</p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=bikashcode-dev&style=flat-square&color=0969DA&label=PROFILE+VIEWS" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/bikashcode-dev?style=flat-square&color=0969DA&label=FOLLOWERS" alt="GitHub followers"/>
-</p>
+1. Home Energy Tracker (IoT)
 
-</div>
+• Problem: High-frequency smart-meter readings require asynchronous ingestion and automated anomaly insights without blocking API threads.
+• Architecture: Event-driven microservices built with Java, Spring Boot, and Apache Kafka to stream device telemetry, paired with an LLM integration that summarizes consumption patterns.
 
----
+2. InsightIQ — Natural Language Data Analyst
 
-## 👨‍💻 About Me
+• Problem: Non-technical users struggle to write complex SQL queries and generate charts from raw tabular datasets.
+• Architecture: Multi-service analytics system combining a Spring Boot core API with a Python/Pandas execution service that converts natural language prompts into validated SQL queries and visual reports.
 
-I'm a **Java Backend and Full-Stack Developer** specializing in **Spring Boot, React, REST APIs, microservices, Docker, and AI integrations**, based in Delhi, India. I enjoy building practical web applications, designing scalable backend systems, integrating databases, and creating reliable full-stack solutions.
+3. Syncore Social Publishing Platform
 
-- 🎯 **Target roles:** Java Full-Stack Developer · Backend Developer · Junior Software Engineer
-- 💼 **Availability:** Open to entry-level opportunities and immediate joining
-- 💡 **Interests:** Full-stack development, LLM integrations, workflow automation, and solving real-world problems
+• Problem: Multi-user content platforms require stateless authentication, role-based access control, and structured CRUD workflows.
+• Architecture: Full-stack Spring Boot & React application implementing secure account management, post lifecycle workflows, and relational data persistence.
 
----
+Technical Stack
 
-## 🎯 Career Focus
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💼 Roles I'm Targeting</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Java_Backend-Developer-0969DA?style=flat-square" alt="Java Backend Developer"/><br/>
-        <img src="https://img.shields.io/badge/Java_Full_Stack-Developer-6F42C1?style=flat-square" alt="Java Full Stack Developer"/><br/>
-        <img src="https://img.shields.io/badge/React-Full_Stack-1F883D?style=flat-square" alt="React Full Stack Developer"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 Currently using these new tech.. to build project </h3>
-      <p>
-        <img src="https://img.shields.io/badge/Microservices-0969DA?style=flat-square" alt="Microservices"/>
-        <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
-        <img src="https://img.shields.io/badge/CI%2FCD-6F42C1?style=flat-square" alt="CI/CD"/><br/>
-        <img src="https://img.shields.io/badge/System_Design-1F883D?style=flat-square" alt="System Design"/>
-        <img src="https://img.shields.io/badge/LLM-8250DF?style=flat-square" alt="LLM"/>
-        <img src="https://img.shields.io/badge/Automation-BC4C00?style=flat-square" alt="Automation"/>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>☕ Languages</h3>
-
-<img height="34" src="https://skillicons.dev/icons?i=java,c,js&perline=3" alt="Java, C, JavaScript"/>
-
-<sub>Java · JavaScript</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>⚙️ Backend & APIs</h3>
-
-<img height="34" src="https://skillicons.dev/icons?i=spring&perline=1" alt="Spring"/>
-
-<sub>Spring Boot · Spring MVC · Spring Security · JDBC · JPA / Hibernate</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🎨 Frontend</h3>
-
-<img height="34" src="https://skillicons.dev/icons?i=html,css,react&perline=3" alt="HTML, CSS, React"/>
-
-<sub>HTML · CSS · JavaScript · React</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🗄️ Databases & Cache</h3>
-
-<img height="34" src="https://skillicons.dev/icons?i=mysql,mongodb,redis&perline=3" alt="MySQL, MongoDB, Redis"/>
-
-<sub>MySQL · MongoDB · Redis</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🧰 Tools & Testing</h3>
-
-<img height="34" src="https://skillicons.dev/icons?i=git,github,maven,postman,vscode&perline=5" alt="Git, GitHub, Maven, Postman, VS Code"/>
-
-<sub>Git · GitHub · Maven · Postman · VS Code · JUnit · SonarQube</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>☁️ Cloud & Delivery</h3>
-
-<img height="34" src="https://skillicons.dev/icons?i=azure,docker,githubactions&perline=3" alt="Azure, Docker, GitHub Actions"/>
-
-<sub>Azure · Docker · GitHub Actions · CI/CD · Render · Netlify</sub>
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=bikashcode-dev&show_icons=true&hide_border=true&theme=default&rank_icon=github" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bikashcode-dev&layout=compact&hide_border=true&theme=default" alt="Most used languages"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=bikashcode-dev&hide_border=true&theme=default" alt="GitHub contribution streak"/>
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-I'm open to meeting developers, collaborating on useful software, and discussing opportunities in Java, backend, and full-stack development.
-
-<a href="https://www.linkedin.com/in/bikash-sah-java"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-<a href="mailto:bikashsah.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
-
-<sub>Building useful things · Improving every day · One commit at a time</sub>
-
-</div>
+• Backend: Java, Spring Boot, Spring Security, Spring Data JPA / Hibernate, REST APIs, Apache Kafka
+• Frontend: React, JavaScript (ES6+), HTML5, CSS3
+• Data & Caching: MySQL, PostgreSQL, MongoDB, Redis
+• Infrastructure & Testing: Docker, GitHub Actions (CI/CD), Maven, JUnit, Azure
